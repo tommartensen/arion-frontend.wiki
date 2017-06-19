@@ -1,1 +1,1 @@
-Welcome to the arion-frontend wiki!
+Welcome to the Arion wiki!
